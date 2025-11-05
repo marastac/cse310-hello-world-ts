@@ -1,22 +1,23 @@
 # Overview
 
-This small software project demonstrates how to create and execute a simple **"Hello World"** program using **TypeScript**.  
-The purpose of this module is to practice working with Node.js, TypeScript configuration, and GitHub workflow as part of improving software engineering skills.
+This project demonstrates how to create and run a simple **"Hello World"** program using **TypeScript**.  
+It confirms that Node.js, TypeScript, and GitHub are all configured properly.
 
-The program simply prints a personalized message:  
+The program prints a personalized greeting message:  
 `Hello World from TypeScript, Mario!`
 
-[Software Demo Video](http://youtube.link.goes.here)
+**Demo Video:**  
+[Software Demo Video](https://youtu.be/ZLeY3_XB8A8)
 
 # Development Environment
 
-- **Visual Studio Code** for coding and running scripts
-- **Node.js** and **npm** for project management
-- **TypeScript** and **ts-node** for compiling and executing TypeScript code
-- **Git** and **GitHub** for version control
+- **Editor:** Visual Studio Code
+- **Runtime:** Node.js and npm
+- **Language:** TypeScript (target ES2020, module CommonJS)
+- **Tools:** ts-node for direct execution, Git and GitHub for version control
 
 # Useful Websites
 
-- [Node.js Documentation](https://nodejs.org/en/docs)
-- [TypeScript Official Docs](https://www.typescriptlang.org/docs/)
-- [GitHub Docs - Getting Started](https://docs.github.com/en/get-started)
+- [TypeScript Documentation](https://www.typescriptlang.org/docs/)
+- [Node.js Documentation](https://nodejs.org/en/docs/)
+- [GitHub Getting Started](https://docs.github.com/en/get-started)
